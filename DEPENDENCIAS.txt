@@ -1,0 +1,2 @@
+Supabase JavaScript SDK 2.120.0
+Incluido localmente en assets/supabase.js. No requiere CDN ni npm para publicar.
